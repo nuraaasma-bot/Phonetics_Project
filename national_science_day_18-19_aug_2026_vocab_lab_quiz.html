@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>National Science Day 18-19 August 2026 - VocabLab Quiz</title>
+<style>
+:root{--blue:#0b63ce;--blue2:#114a9c;--light:#eef6ff;--ink:#17324d;--green:#18864b;--red:#c5392f;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:linear-gradient(135deg,#eaf4ff 0%,#ffffff 55%,#dbeeff 100%);color:var(--ink);min-height:100vh}
+.container{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+.cover,.quiz-panel,.result-panel{background:rgba(255,255,255,.96);border:1px solid #d5e7fb;border-radius:26px;box-shadow:0 18px 50px rgba(20,76,138,.14);overflow:hidden}
+.cover-hero{padding:64px 34px;background:linear-gradient(135deg,#0d5db8,#2d8cff);color:white;text-align:center;position:relative}
+.cover-hero:before,.cover-hero:after{content:"SCIENCE";position:absolute;font-size:94px;font-weight:900;letter-spacing:12px;opacity:.06;white-space:nowrap}
+.cover-hero:before{top:-5px;left:-35px;transform:rotate(-7deg)}
+.cover-hero:after{bottom:-12px;right:-45px;transform:rotate(6deg)}
+.badge{display:inline-block;padding:8px 15px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.12);font-weight:700;font-size:14px;letter-spacing:.4px}
+h1{font-size:clamp(36px,7vw,66px);line-height:1.02;margin:18px 0 12px;font-weight:900;letter-spacing:-1.6px}
+.subtitle{font-size:clamp(22px,4vw,34px);font-weight:800;margin:0 0 12px;color:#fff}
+.desc{font-size:17px;opacity:.95;margin:0}
+.cover-body{padding:34px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:30px}
+.stat{background:var(--light);border:1px solid #d6e8ff;padding:18px 10px;border-radius:18px;text-align:center;font-weight:800;color:var(--blue2)}
+.ready{text-align:center;font-size:26px;font-weight:900;margin:8px 0 14px;color:var(--blue2)}
+.instructions{background:#f8fbff;border-left:5px solid var(--blue);padding:18px 20px;border-radius:14px;line-height:1.6;margin:0 auto 24px;max-width:820px}
+.btn{border:none;border-radius:14px;padding:15px 28px;font-size:17px;font-weight:800;cursor:pointer;transition:.2s;background:linear-gradient(135deg,var(--blue),#2787ef);color:white;box-shadow:0 10px 24px rgba(11,99,206,.22)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(11,99,206,.28)}
+.center{text-align:center}
+.hidden{display:none!important}
+.quiz-head{padding:28px 30px;background:linear-gradient(135deg,#0b63ce,#247fdf);color:#fff;display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}
+.quiz-head h2{margin:0;font-size:28px}.progress-wrap{min-width:220px}.progress-label{font-size:14px;margin-bottom:7px}.bar{height:10px;background:rgba(255,255,255,.25);border-radius:99px;overflow:hidden}.bar>div{height:100%;width:0;background:white;transition:.25s}
+.questions{padding:26px}
+.section-title{margin:30px 0 14px;padding:12px 16px;border-radius:12px;background:#eaf4ff;color:#0b4f9d;font-size:18px;font-weight:900}
+.section-title:first-child{margin-top:0}
+.q{border:1px solid #dfeaf7;border-radius:18px;padding:20px;margin:14px 0;background:#fff}
+.q h3{font-size:18px;margin:0 0 14px;line-height:1.45}.options{display:grid;gap:10px}.option{display:flex;gap:10px;align-items:flex-start;padding:12px 13px;border-radius:12px;border:1px solid #d8e5f2;cursor:pointer;background:#fbfdff}.option:hover{border-color:#9bc6f4;background:#f4f9ff}.option input{margin-top:3px;accent-color:var(--blue)}
+.submit-wrap{padding:8px 26px 32px;text-align:center}.warn{color:var(--red);font-weight:800;margin:0 0 12px}
+.result-panel{padding-bottom:30px}.result-top{background:linear-gradient(135deg,#0b63ce,#267fe0);color:#fff;text-align:center;padding:38px 22px}.score{font-size:64px;font-weight:900;line-height:1}.score-sub{font-size:18px;margin-top:8px}.result-body{padding:26px}.review{border-radius:16px;padding:17px;margin:12px 0;border:1px solid}.review.correct{border-color:#b8e5ca;background:#f1fbf5}.review.wrong{border-color:#efc0bb;background:#fff5f4}.review h4{margin:0 0 9px;font-size:17px}.answer-line{margin:5px 0}.correct-text{color:var(--green);font-weight:800}.wrong-text{color:var(--red);font-weight:800}.explain{margin-top:8px;color:#445e76;line-height:1.5}
+.footer-note{text-align:center;color:#587087;font-size:13px;margin-top:20px}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}.cover-hero{padding:50px 22px}.cover-body,.questions,.result-body{padding:20px}.quiz-head{padding:22px}.cover-hero:before,.cover-hero:after{font-size:58px}}
+</style>
+</head>
+<body>
+<div class="container">
+<section id="cover" class="cover">
+  <div class="cover-hero">
+    <div class="badge">NATIONAL SCIENCE DAY</div>
+    <h1>National Science Day<br><span style="font-size:.48em;letter-spacing:.2px;">18–19 August 2026</span></h1>
+    <div class="subtitle">VocabLab: The Ultimate Science Word Quest</div>
+    <p class="desc">English Science Quiz Set A for Upper Secondary School Students</p>
+  </div>
+  <div class="cover-body">
+    <div class="stats">
+      <div class="stat">20 Questions</div><div class="stat">20 Points</div><div class="stat">CEFR A1–B1</div><div class="stat">Instant Score & Answers</div>
+    </div>
+    <div class="ready">Are you ready to start the quiz?</div>
+    <div class="instructions"><strong>Instructions:</strong> Choose the best answer (A, B, C, or D). Each question is worth 1 point, for a total of 20 points. Once you click <strong>“Submit Quiz,”</strong> the system will immediately display your score, the correct answers, and explanations.</div>
+    <div class="center"><button class="btn" onclick="startQuiz()">Start Quiz</button></div>
+  </div>
+</section>
+
+<section id="quiz" class="quiz-panel hidden">
+  <div class="quiz-head"><div><h2>National Science Day 18–19 August 2026</h2><div>VocabLab: The Ultimate Science Word Quest • Set A</div></div><div class="progress-wrap"><div class="progress-label" id="progressText">0 of 20 answered</div><div class="bar"><div id="progressBar"></div></div></div></div>
+  <form id="quizForm"><div class="questions" id="questions"></div><div class="submit-wrap"><div id="warning" class="warn"></div><button type="button" class="btn" onclick="submitQuiz()">Submit Quiz</button></div></form>
+</section>
+
+<section id="result" class="result-panel hidden">
+  <div class="result-top"><div class="score" id="score">0/20</div><div class="score-sub" id="scoreMessage"></div></div>
+  <div class="result-body"><h2>Answers & Explanations</h2><div id="review"></div><div class="center" style="margin-top:26px"><button class="btn" onclick="restartQuiz()">Try Again</button></div></div>
+</section>
+<div class="footer-note">National Science Day • 18–19 August 2026 • VocabLab: The Ultimate Science Word Quest<br>Upper Secondary School • CEFR A1–B1</div>
+</div>
+<script>
+const quizData=[
+{section:'Part 1: Life Science & Ecosystems',q:'What is an ecosystem?',o:['A group of stars','Living things and their environment interacting together','Only animals in a forest','Only plants in an area'],a:1,e:'An ecosystem includes living organisms and the non-living environment interacting together.'},
+{section:'Part 1: Life Science & Ecosystems',q:'Which organism is a producer in an ecosystem?',o:['Green plant','Tiger','Mushroom','Human'],a:0,e:'Green plants are producers because they make their own food by photosynthesis.'},
+{section:'Part 1: Life Science & Ecosystems',q:'In a food chain, what is the main source of energy for most ecosystems?',o:['The Moon','The Sun','Soil','Rocks'],a:1,e:'Most ecosystems receive their original energy from sunlight captured by producers.'},
+{section:'Part 1: Life Science & Ecosystems',q:'Which is an abiotic factor in an ecosystem?',o:['Grass','Bacteria','Water','Insects'],a:2,e:'Water is non-living, so it is an abiotic factor.'},
+{section:'Part 1: Life Science & Ecosystems',q:'Which human activity can reduce biodiversity?',o:['Protecting forests','Planting native trees','Destroying natural habitats','Recycling materials'],a:2,e:'Habitat destruction can reduce the number and variety of species in an ecosystem.'},
+{section:'Part 1: Life Science & Ecosystems',q:'Why is biodiversity important to ecosystems?',o:['It can help ecosystems remain stable.','It stops all natural changes.','It removes all competition.','It makes every organism identical.'],a:0,e:'Greater biodiversity can help ecosystems stay balanced and respond to environmental changes.'},
+{section:'Part 2: Matter & Chemistry',q:'What is the smallest unit of an element that keeps the properties of that element?',o:['Cell','Atom','Tissue','Organ'],a:1,e:'An atom is the basic unit of an element that retains that element’s chemical properties.'},
+{section:'Part 2: Matter & Chemistry',q:'Which particle has a negative electric charge?',o:['Proton','Neutron','Electron','Nucleus'],a:2,e:'Electrons carry negative electric charge.'},
+{section:'Part 2: Matter & Chemistry',q:'Which substance has a pH lower than 7?',o:['An acid','A base','A neutral solution','Pure water'],a:0,e:'Acidic solutions generally have a pH below 7.'},
+{section:'Part 2: Matter & Chemistry',q:'What happens to atoms during a chemical reaction?',o:['They disappear completely.','They change into energy only.','They are rearranged to form new substances.','They become living cells.'],a:2,e:'Chemical reactions rearrange atoms and bonds to form new substances.'},
+{section:'Part 3: Physics, Force & Energy',q:'What is the SI unit of force?',o:['Watt','Newton','Joule','Volt'],a:1,e:'The SI unit of force is the newton (N).'},
+{section:'Part 3: Physics, Force & Energy',q:'A car travels 100 kilometers in 2 hours. What is its average speed?',o:['25 km/h','50 km/h','100 km/h','200 km/h'],a:1,e:'Average speed = distance ÷ time = 100 ÷ 2 = 50 km/h.'},
+{section:'Part 3: Physics, Force & Energy',q:'What force pulls objects toward the Earth?',o:['Magnetic force','Electric force','Gravitational force','Friction only'],a:2,e:'Gravity attracts objects with mass toward the Earth.'},
+{section:'Part 3: Physics, Force & Energy',q:'Which is a renewable source of energy?',o:['Coal','Petroleum','Solar energy','Natural gas'],a:2,e:'Solar energy is renewable because sunlight is naturally replenished.'},
+{section:'Part 3: Physics, Force & Energy',q:'When a ball falls from a high place, its gravitational potential energy mainly changes into _____.',o:['kinetic energy','chemical energy','nuclear energy','electrical energy'],a:0,e:'As the ball falls, gravitational potential energy is converted mainly into kinetic energy.'},
+{section:'Part 4: Earth & Space Science',q:'Why do we have day and night on Earth?',o:['The Earth rotates on its axis.','The Moon moves around Earth.','The Sun moves around Earth every day.','Earth stops moving at night.'],a:0,e:'Day and night occur because Earth rotates on its axis.'},
+{section:'Part 4: Earth & Space Science',q:'What is the main cause of the seasons on Earth?',o:['Changes in the size of the Sun','The tilt of Earth\'s axis as Earth orbits the Sun','The daily rotation of Earth','The phases of the Moon'],a:1,e:'The seasons are mainly caused by Earth’s axial tilt as it orbits the Sun.'},
+{section:'Part 4: Earth & Space Science',q:'Which star is closest to Earth?',o:['Sirius','Polaris','The Sun','Betelgeuse'],a:2,e:'The Sun is the closest star to Earth.'},
+{section:'Part 5: Environment & Scientific Thinking',q:'Which action is the best example of conserving natural resources?',o:['Using more single-use plastic','Burning more fossil fuels','Reducing, reusing, and recycling materials','Cutting down forests without replanting'],a:2,e:'Reducing, reusing, and recycling help conserve materials and reduce waste.'},
+{section:'Part 5: Environment & Scientific Thinking',q:'A student wants to test whether the amount of light affects plant growth. What should the student change in the experiment?',o:['Only the amount of light','Both light and water','Light, water, and soil at the same time','Every condition each day'],a:0,e:'To test the effect of light fairly, only the amount of light should change while other variables stay controlled.'}
+];
+function renderQuestions(){const host=document.getElementById('questions');host.innerHTML='';let last='';quizData.forEach((item,i)=>{if(item.section!==last){const s=document.createElement('div');s.className='section-title';s.textContent=item.section;host.appendChild(s);last=item.section;}const box=document.createElement('div');box.className='q';box.innerHTML=`<h3>${i+1}. ${item.q}</h3><div class="options">${item.o.map((opt,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}"> <span><strong>${String.fromCharCode(65+j)}.</strong> ${opt}</span></label>`).join('')}</div>`;host.appendChild(box);});document.querySelectorAll('input[type=radio]').forEach(x=>x.addEventListener('change',updateProgress));}
+function updateProgress(){let n=0;quizData.forEach((_,i)=>{if(document.querySelector(`input[name=q${i}]:checked`))n++;});document.getElementById('progressText').textContent=`${n} of 20 answered`;document.getElementById('progressBar').style.width=(n/20*100)+'%';document.getElementById('warning').textContent='';}
+function startQuiz(){document.getElementById('cover').classList.add('hidden');document.getElementById('quiz').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});}
+function submitQuiz(){let unanswered=[];let answers=[];quizData.forEach((_,i)=>{const c=document.querySelector(`input[name=q${i}]:checked`);if(!c)unanswered.push(i+1);else answers.push(Number(c.value));});if(unanswered.length){document.getElementById('warning').textContent=`Please answer all questions. Missing: ${unanswered.join(', ')}`;document.querySelector(`input[name=q${unanswered[0]-1}]`).closest('.q').scrollIntoView({behavior:'smooth',block:'center'});return;}let score=0;let html='';quizData.forEach((item,i)=>{const sel=Number(document.querySelector(`input[name=q${i}]:checked`).value);const ok=sel===item.a;if(ok)score++;html+=`<div class="review ${ok?'correct':'wrong'}"><h4>${i+1}. ${item.q}</h4><div class="answer-line">Your answer: <span class="${ok?'correct-text':'wrong-text'}">${String.fromCharCode(65+sel)}. ${item.o[sel]}</span></div><div class="answer-line">Correct answer: <span class="correct-text">${String.fromCharCode(65+item.a)}. ${item.o[item.a]}</span></div><div class="explain"><strong>Explanation:</strong> ${item.e}</div></div>`;});document.getElementById('score').textContent=`${score}/20`;document.getElementById('scoreMessage').textContent=score>=16?'Excellent work!':score>=12?'Good job! Keep practicing.':score>=8?'Nice effort. Review the explanations below.':'Keep learning and try again!';document.getElementById('review').innerHTML=html;document.getElementById('quiz').classList.add('hidden');document.getElementById('result').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});}
+function restartQuiz(){document.getElementById('quizForm').reset();updateProgress();document.getElementById('result').classList.add('hidden');document.getElementById('cover').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});}
+renderQuestions();
+</script>
+</body></html>
